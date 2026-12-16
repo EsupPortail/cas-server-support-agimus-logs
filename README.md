@@ -34,8 +34,8 @@ Le fichier produit est de la forme :
 
 Testé sur 
 
- - CAS V7.1.6
-
+ - CAS v7.3.X
+ - CAS v8.0.5
 
 ## Installation
 
